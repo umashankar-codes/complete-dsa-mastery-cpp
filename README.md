@@ -1,20 +1,108 @@
-# complete-dsa-mastery-cpp
-My complete journey of learning Data Structures and Algorithms in C++ from fundamentals to advanced problem solving.
+\# DSA Mastery with C++
 
-## About Me
 
-**Umashankar Verma**
 
-B.Tech Computer Science Engineering Student.
+A structured journey to mastering Data Structures and Algorithms using C++, with a focus on problem-solving, technical interviews, and software engineering placements.
 
-I am learning C++ and Data Structures & Algorithms from fundamentals to advanced problem solving.
 
-My goal is to become a skilled Software Engineer.
 
-## My Learning Goals
+\## About This Repository
 
-- Master C++ programming.
-- Understand Data Structures and Algorithms deeply.
-- Develop strong problem-solving skills.
-- Build real-world software projects.
-- Prepare for technical interviews.
+
+
+This repository documents my complete DSA learning journey, from C++ fundamentals to advanced algorithms.
+
+
+
+\## Learning Goals
+
+
+
+\- Master C++ and STL.
+
+\- Understand Data Structures and Algorithms deeply.
+
+\- Solve problems using brute force and optimized approaches.
+
+\- Analyze time and space complexity.
+
+\- Prepare for technical interviews and placements.
+
+\- Build practical projects using DSA concepts.
+
+
+
+\## Repository Structure
+
+
+
+| Folder | Purpose |
+
+|---|---|
+
+| 00–13 | C++ foundations, DSA and advanced algorithms |
+
+| 14 | Core Computer Science subjects |
+
+| 15 | Projects |
+
+| 16 | Company-wise preparation |
+
+| 17 | Interview preparation |
+
+| 18 | Aptitude and communication |
+
+| 19 | Revision and assessment |
+
+| 20 | Problem-solving platforms |
+
+| TEMPLATES | Reusable learning and coding templates |
+
+
+
+\## Problem-Solving Method
+
+
+
+For every problem, I aim to document:
+
+
+
+1\. Problem understanding
+
+2\. Brute-force approach
+
+3\. Optimized approach
+
+4\. C++ implementation
+
+5\. Dry run
+
+6\. Time and space complexity
+
+7\. Edge cases
+
+8\. Key learnings
+
+
+
+\## My Commitment
+
+
+
+I believe in consistency, independent problem-solving, understanding fundamentals, and documenting genuine progress.
+
+
+
+\*\*Language:\*\* C++  
+
+\*\*Goal:\*\* Become placement-ready through strong problem-solving skills.
+
+
+
+\---
+
+
+
+\*Learning consistently. Improving continuously. Building a strong engineering foundation.\*
+
